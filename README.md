@@ -5,6 +5,8 @@ total payable amount, live as you type, with a breakdown of the first
 3 months and a year by year amortisation table (principal, interest
 and balance for each year). Invalid inputs show validation messages.
 
+Live demo: https://loan-emi-calculator-rust.vercel.app
+
 ## Run locally
 
 ```bash
